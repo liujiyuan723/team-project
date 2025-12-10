@@ -1,0 +1,28 @@
+public class Dog {//alt+insert=>构造方法快捷键  ctrl+a=>全
+    private String name;
+    private int age;
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public int getAge() {
+        return age;
+    }
+
+    public void setAge(int age) {
+        this.age = age;
+    }
+
+    public Dog(int age, String name) {
+        this.age = age;
+        this.name = name;
+    }
+
+    public Dog() {
+    }
+}
